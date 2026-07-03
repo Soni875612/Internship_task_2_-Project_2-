@@ -158,9 +158,9 @@ Soni
 
 <img width="1908" height="816" alt="image" src="https://github.com/user-attachments/assets/763049b0-1227-446d-b40a-f6cec33b3759" />
 
-🔗 LinkedIn: linkedin.com/in/soni-devi-131a9938b
-💻 GitHub: github.com/Soni875612
-🧩 LeetCode: leetcode.com/u/soni_2007
+## 🔗 LinkedIn: linkedin.com/in/soni-devi-131a9938b | 
+## 💻 GitHub: github.com/Soni875612 | 
+## 🧩 LeetCode: leetcode.com/u/soni_2007
 
 
 
